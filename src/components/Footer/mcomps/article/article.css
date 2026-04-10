@@ -1,0 +1,7 @@
+.article{
+    grid-area: article;
+    background-color: #EC7676FF;
+    width: 60vw;
+    border-left: #000000 solid 2px;
+    border-right: black solid 2px;
+}
